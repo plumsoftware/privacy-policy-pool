@@ -14,7 +14,7 @@ The Application stores and processes personal data that you have provided to the
 
 Please note that the Application utilizes third-party services that have their own Terms and Conditions. Below are the links to the Terms and Conditions of the third-party service providers used by the Application:
 
-*   [Рекламная сеть Яндекса]([https://developers.google.com/admob/terms](https://partner.yandex.ru/))
+*   [Рекламная сеть Яндекса](https://partner.yandex.ru/)
 *   [Google Analytics for Firebase](https://www.google.com/analytics/terms/)
 *   [Firebase Crashlytics](https://firebase.google.com/terms/crashlytics)
 
